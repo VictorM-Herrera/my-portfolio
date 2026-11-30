@@ -152,7 +152,7 @@ export default function Portfolio() {
                     ? "Programming / Computer Science studies"
                     : "Estudios en Programación / Tecnicatura Universitaria en Programación"}
                 </h3>
-                <span className="timeline-date">{lang === "en" ? "mar 2023 – Present" : "mar 2023 – Actualidad"}</span>
+                <span className="timeline-date">{lang === "en" ? "mar 2023 – nov 2026" : "mar 2023 – nov 2026"}</span>
               </div>
               <p className="timeline-company">UTN · Udemy · Bootcamps</p>
               <ul className="timeline-list">
