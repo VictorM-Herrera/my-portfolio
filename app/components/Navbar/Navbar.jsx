@@ -12,7 +12,7 @@ export default function Navbar() {
   const pathname = usePathname();
   const showBackButton = pathname !== "/";
   const resumeFiles = {
-    es: "/CV-VictorMaximilianoHerrera-Español",
+    es: "/CV-VictorMaximilianoHerrera-ES.pdf",
     en: "/CV-VictorMaximilianoHerrera-EN.pdf",
   };
 //test
