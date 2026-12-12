@@ -11,6 +11,44 @@ export default function Projects() {
       <h2 className="project-title">{lang === "en" ? "My Projects" : "Mis proyectos"}</h2>
 
       <div className="projects-section">
+        {/* Deal Hunter */}
+        <div className="project">
+          <p>"Deal Hunter" Next-Python-AI Agent</p>
+
+          <div className="image-wrapper">
+            <Image className="project-image" src="/projects/deal-hunter.png" alt="DealHunter" width={350} height={250} />
+
+            <div className="picon-section">
+              <a href="https://github.com/NavarroFer/deal-hunter-agent" target="_blank">
+                <Image
+                  src="/icons/github.png"
+                  alt="github"
+                  width={30}
+                  height={30}
+                  title={lang === "en" ? "View repo" : "Ir al repositorio"}
+                />
+              </a>
+              <a href="https://agentverse.ai/agents/details/agent1qvm22vx4pv2eagdgv7eaxw96jtn76752ae9syucty2qfa9j6p0m2we9r8qm/profile" target="_blank">
+                <Image
+                  src="/icons/agents.png"
+                  alt="github"
+                  width={30}
+                  height={30}
+                  title={lang === "en" ? "View agent profile" : "Ver perfil del agente"}
+                />
+              </a>
+              <a href="https://deal-hunter-agent.vercel.app" target="_blank">
+                <Image
+                  src="/icons/external_link.png"
+                  alt="live"
+                  width={26}
+                  height={26}
+                  title={lang === "en" ? "View site" : "Ver la pagina"}
+                />
+              </a>
+            </div>
+          </div>
+        </div>
         {/* Xbox Games */}
         <div className="project">
           <p>"Xbox games" e-commerce</p>
@@ -230,6 +268,7 @@ export default function Projects() {
             </div>
           </div>
         </div>
+
       </div>
     </div>
   );
