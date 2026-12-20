@@ -241,6 +241,35 @@ export default function Projects() {
 
         {/* HiveRH */}
         <div className="project">
+          <p>"HiveRH-Front" TypeScript-Angular-project</p>
+
+          <div className="image-wrapper">
+            <Image className="project-image" src="/projects/hiverhfront.png" alt="HiveRH" width={350} height={250} />
+
+            <div className="picon-section">
+              <a href="https://github.com/VictorM-Herrera/HiveRH-front" target="_blank">
+                <Image
+                  src="/icons/github.png"
+                  alt="github"
+                  width={30}
+                  height={30}
+                  title={lang === "en" ? "View repo" : "Ir al repositorio"}
+                />
+              </a>
+              <a href="https://hive-rh.calmfire.ar/" target="_blank">
+                <Image
+                  src="/icons/external_link.png"
+                  alt="live"
+                  width={26}
+                  height={26}
+                  title={lang === "en" ? "View site" : "Ver la pagina"}
+                />
+              </a>
+            </div>
+          </div>
+        </div>
+        {/* HiveRH */}
+        <div className="project">
           <p>"HiveRH-API" Java-Springboot-project</p>
 
           <div className="image-wrapper">
